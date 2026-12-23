@@ -1,34 +1,36 @@
-# ðŸ”Œ IoT & Embedded Firmware Systems
+<p align="center">
+  <img src="assets/banner.png" alt="Suite Universitaria: C++, C#/.NET, IoT y FPGA" width="100%" />
+</p>
 
-<div align="center">
+# IoT, Embedded Firmware & FPGA Systems
 
-![C++](https://img.shields.io/badge/C%2B%2B-Arduino-00599E?style=for-the-badge&logo=cplusplus)
-![IoT](https://img.shields.io/badge/Domain-IoT_%26_Embedded-green?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)
+Prototipos de firmware para microcontroladores (**Arduino / ESP32**), automatización **Smart Home**, laboratorios de sensores y diseño de lógica digital sintetizable (**VHDL / Vivado**) desarrollados durante la **Ingeniería en Ciberseguridad (INTEC)**.
 
-Prototipos de firmware para microcontroladores (Arduino / ESP32), sistemas de automatizaciÃ³n Smart Home y control de sensores de seguridad.
+## Módulos incluidos
 
-<br>
-<a href="https://www.linkedin.com/in/ldmsboy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://peerlist.io/ldmsboy"><img src="https://img.shields.io/badge/Peerlist-00CA51?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist"></a>
-<a href="https://x.com/LuisDaniel38815"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+### Firmware IoT y Arduino (`firmware/`)
 
-</div>
+| Archivo / Carpeta | Tecnología | Descripción |
+| :--- | :--- | :--- |
+| **`Smart_house_code/Smart_house_code.ino`** | Arduino · Domótica | Sistema domótico de control de sensores y actuadores para hogar inteligente. |
+| **`Comandos_por_el_serial_RGB.ino`** | Arduino · Serial | Controlador de iluminación RGB mediante comandos por puerto serial en tiempo real. |
+| **`Actividad_2.ino`** | Arduino · Seguridad | Lógica de monitoreo ambiental y alertas. |
+| **`Arduino-Labs-INTEC/barraLed.ino`** | Arduino · `IMC207` | Control secuencial de barra de LEDs. |
+| **`Arduino-Labs-INTEC/distanciapruebasemi.ino`** | Arduino · `IMC207` | Lectura y validación con sensor ultrasónico de distancia. |
+| **`Arduino-Labs-INTEC/RGBled.ino`** | Arduino · `IMC207` | Modulación PWM para LED RGB. |
+| **`Arduino-Labs-INTEC/step.ino`** | Arduino · `IMC207` | Control de motor paso a paso (stepper). |
+
+### Hardware y Lógica Digital (`hardware-fpga/`)
+
+| Archivo | Tecnología | Descripción |
+| :--- | :--- | :--- |
+| **`SumaR.vhd`** | VHDL · Xilinx Vivado | Módulo sumador/restador binario sintetizable para arquitectura del computador. |
+
+## Requisitos
+
+- **Arduino IDE** o **PlatformIO** (para archivos `.ino` en Arduino UNO / Mega / ESP32).
+- **Xilinx Vivado** o simulador VHDL compatible (para `SumaR.vhd`).
 
 ---
 
-## ðŸ“Œ MÃ³dulos
-- **Smart_house_code.ino**: Sistema domÃ³tico de control de sensores y actuadores para hogares inteligentes.
-- **Comandos_por_el_serial_RGB.ino**: Controlador de iluminaciÃ³n RGB mediante comunicaciÃ³n serial en tiempo real.
-- **Actividad_2.ino**: LÃ³gica de monitoreo ambiental y alarmas de seguridad.
-
----
-
-## ðŸ› ï¸ Requisitos
-* Arduino IDE o PlatformIO
-* Microcontrolador compatible (Arduino UNO / Mega / ESP32)
-
----
-
-## ðŸ“„ Licencia
-Licencia **MIT**.
+*Portafolio técnico de [Luis Daniel Méndez Sosa](https://linkedin.com/in/ldmsboy) · Ingeniero en Ciberseguridad (INTEC).*
