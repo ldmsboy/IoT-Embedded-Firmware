@@ -1,35 +1,19 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Suite Universitaria: C++, C#/.NET, IoT y FPGA" width="100%" />
+  <img src="assets/banner.png" alt="Índice de Hardware, IoT y FPGA" width="100%" />
 </p>
 
-# IoT, Embedded Firmware & FPGA Systems
+# Índice de Proyectos Individuales: IoT, Arduino y FPGA
 
-Prototipos de firmware para microcontroladores (**Arduino / ESP32**), automatización **Smart Home**, laboratorios de sensores y diseño de lógica digital sintetizable (**VHDL / Vivado**) desarrollados durante la **Ingeniería en Ciberseguridad (INTEC)**.
+Cada prototipo de hardware, domótica y lógica digital fue separado en su propio **repositorio individual** con su documentación y banner estilo Apple:
 
-## Módulos incluidos
-
-### Firmware IoT y Arduino (`firmware/`)
-
-| Archivo / Carpeta | Tecnología | Descripción |
+| Repositorio | Tecnología | Descripción |
 | :--- | :--- | :--- |
-| **`Smart_house_code/Smart_house_code.ino`** | Arduino · Domótica | Sistema domótico de control de sensores y actuadores para hogar inteligente. |
-| **`Comandos_por_el_serial_RGB.ino`** | Arduino · Serial | Controlador de iluminación RGB mediante comandos por puerto serial en tiempo real. |
-| **`Actividad_2.ino`** | Arduino · Seguridad | Lógica de monitoreo ambiental y alertas. |
-| **`Arduino-Labs-INTEC/barraLed.ino`** | Arduino · `IMC207` | Control secuencial de barra de LEDs. |
-| **`Arduino-Labs-INTEC/distanciapruebasemi.ino`** | Arduino · `IMC207` | Lectura y validación con sensor ultrasónico de distancia. |
-| **`Arduino-Labs-INTEC/RGBled.ino`** | Arduino · `IMC207` | Modulación PWM para LED RGB. |
-| **`Arduino-Labs-INTEC/step.ino`** | Arduino · `IMC207` | Control de motor paso a paso (stepper). |
+| [**arduino-smart-house**](https://github.com/ldmsboy/arduino-smart-house) | ESP32 · Arduino · IoT | Sistema domótico con LCD I2C, tira WS2812, sensor ultrasónico, Wi-Fi y Bluetooth *(credenciales saneadas con placeholders)*. |
+| [**arduino-serial-rgb-controller**](https://github.com/ldmsboy/arduino-serial-rgb-controller) | Arduino · Serial · PWM | Controlador de iluminación RGB por comandos seriales (9600 baudios) y modulación PWM. |
+| [**arduino-sensors-actuators-labs**](https://github.com/ldmsboy/arduino-sensors-actuators-labs) | Arduino · IMC207 | Prácticas de sensor ultrasónico, barra LED, motor paso a paso y PWM por botón. |
+| [**fpga-vhdl-adder-subtractor**](https://github.com/ldmsboy/fpga-vhdl-adder-subtractor) | VHDL · Xilinx Vivado | Módulo sumador/restador binario sintetizable (`SumaR.vhd`) para FPGA. |
 
-### Hardware y Lógica Digital (`hardware-fpga/`)
-
-| Archivo | Tecnología | Descripción |
-| :--- | :--- | :--- |
-| **`SumaR.vhd`** | VHDL · Xilinx Vivado | Módulo sumador/restador binario sintetizable para arquitectura del computador. |
-
-## Requisitos
-
-- **Arduino IDE** o **PlatformIO** (para archivos `.ino` en Arduino UNO / Mega / ESP32).
-- **Xilinx Vivado** o simulador VHDL compatible (para `SumaR.vhd`).
+> *Este repositorio se conserva como archivo histórico y punto de navegación hacia los repositorios individuales.*
 
 ---
 

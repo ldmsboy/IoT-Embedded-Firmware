@@ -20,8 +20,8 @@ LiquidCrystal_I2C lcd(0x3F,16,2);
 Freenove_ESP32_WS2812 strip = Freenove_ESP32_WS2812(LEDS_COUNT, LEDS_PIN, CHANNEL, TYPE_GRB);
 
 // Replace with your network credentials
-const char* ssid = "Spacex";
-const char* password = "paolo123";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Set web server port number to 80
 WiFiServer server(80);
